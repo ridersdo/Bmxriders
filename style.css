@@ -1,0 +1,31 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#111;color:white;margin:0;padding:0 10px 90px}
+header{background:#FFD400;color:#111;text-align:center;padding:20px 10px;border-radius:0 0 20px 20px}
+.logo{width:70px;height:70px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:35px;margin:0 auto}
+h1{margin:5px 0 0;font-size:30px}
+.caja{background:#1e1e1e;border-radius:15px;padding:15px;margin-top:15px}
+label{display:block;font-size:13px;color:#FFD400;margin-top:12px;text-align:left}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#2a2a2a;color:white;margin-top:5px;font-size:15px}
+button{width:100%;padding:13px;border:none;border-radius:12px;margin-top:12px;font-weight:bold;font-size:15px;cursor:pointer}
+.amarillo{background:#FFD400;color:#111}
+.gris{background:#333;color:white}
+.gris2{background:#444;color:white}
+.post{background:#2a2a2a;padding:12px;border-radius:12px;margin-top:10px}
+.foto{width:90px;height:90px;background:#FFD400;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:40px;margin:0 auto}
+.stats{display:flex;justify-content:space-around;text-align:center;background:#2a2a2a;padding:12px;border-radius:12px;margin:12px 0}
+nav{position:fixed;bottom:0;left:0;right:0;background:#1e1e1e;display:flex;gap:8px;padding:10px;border-top:2px solid #FFD400}
+nav button{margin:0;background:#2a2a2a;color:white;font-size:13px}
+.oculto{display:none}
+iframe{width:100%;height:280px;border:0;border-radius:15px;margin-top:10px}
+.filtros{display:flex;gap:8px;margin-top:10px}
+.chip{width:auto;padding:8px 14px;background:#2a2a2a;color:white;border-radius:20px;font-size:13px}
+.chip.activo{background:#FFD400;color:#111}
+.spot{background:#2a2a2a;padding:12px;border-radius:12px;margin-top:10px;font-size:14px;line-height:1.5;cursor:pointer}
+.spot-img{width:100%;height:150px;object-fit:cover;border-radius:12px;margin-bottom:8px}
+.peque{width:auto;padding:8px 12px;background:#FFD400;color:#111;font-size:13px;margin-top:8px}
+.evento{display:flex;gap:12px;background:#2a2a2a;padding:12px;border-radius:12px;margin-top:12px;align-items:center}
+.fecha{background:#FFD400;color:#111;min-width:55px;text-align:center;padding:10px 5px;border-radius:10px;font-size:14px}
+.foto-grande{width:100%;height:260px;object-fit:cover;border-radius:15px;margin-top:10px}
+.galeria{display:flex;gap:8px;margin-top:10px}
+.galeria img{width:33%;height:80px;object-fit:cover;border-radius:10px;border:2px solid transparent;cursor:pointer}
+.galeria img.seleccionada{border-color:#FFD400}
